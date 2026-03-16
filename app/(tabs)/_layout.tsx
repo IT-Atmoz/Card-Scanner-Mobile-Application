@@ -13,8 +13,8 @@ export default function TabLayout() {
           borderTopWidth: 1,
           borderTopColor: '#e5e7eb',
           height: 60,
-          paddingBottom: 8,
-          paddingTop: 8,
+          paddingBottom: 2,
+          paddingTop: 6,
         },
         tabBarLabelStyle: {
           fontSize: 12,
